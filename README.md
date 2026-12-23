@@ -1,5 +1,7 @@
 # Servo Pneumatic Position Control (PI, Simulink)
 
+**[Interactive simulation](https://uchiha05134.github.io/Uchiha05134/projects/pneumatic.html)**
+
 Coursework project for **Design & Control of Mechatronic Systems (ME-446)**, GIK Institute of
 Engineering Sciences & Technology — PBL-12, Lab Instructor: Engr. Shahab-Uddin.
 Group A6: Muhammad Ahmad Adil Khan, Muhammad Ahmed Shakeel, Muhammad Arsalan Khan,
